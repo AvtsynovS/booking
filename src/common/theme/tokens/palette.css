@@ -1,0 +1,82 @@
+:root {
+  /* ===== Base ===== */
+  --color-base-white: rgb(255, 255, 255);
+  --color-base-black: rgb(0, 0, 0);
+
+  --color-base-grey-1: rgb(242, 246, 250);
+  --color-base-grey-2: rgb(234, 239, 244);
+  --color-base-grey-3: rgb(223, 229, 236);
+  --color-base-grey-4: rgb(203, 213, 225);
+  --color-base-grey-5: rgb(148, 163, 184);
+  --color-base-grey-6: rgb(100, 116, 139);
+  --color-base-grey-7: rgb(71, 85, 105);
+  --color-base-grey-8: rgb(51, 65, 85);
+  --color-base-grey-9: rgb(30, 41, 59);
+  --color-base-grey-10: rgb(15, 23, 42);
+
+  --color-base-sky-1: rgb(240, 249, 255);
+  --color-base-sky-2: rgb(224, 242, 254);
+  --color-base-sky-3: rgb(186, 230, 253);
+  --color-base-sky-4: rgb(125, 211, 252);
+  --color-base-sky-5: rgb(56, 189, 248);
+  --color-base-sky-6: rgb(14, 165, 233);
+  --color-base-sky-7: rgb(31, 128, 173);
+  --color-base-sky-8: rgb(3, 105, 161);
+  --color-base-sky-9: rgb(7, 89, 133);
+  --color-base-sky-10: rgb(0, 75, 122);
+
+  --color-base-blue-1: rgb(239, 246, 255);
+  --color-base-blue-2: rgb(219, 234, 254);
+  --color-base-blue-3: rgb(191, 219, 254);
+  --color-base-blue-4: rgb(147, 197, 253);
+  --color-base-blue-5: rgb(96, 165, 250);
+  --color-base-blue-6: rgb(59, 130, 246);
+  --color-base-blue-7: rgb(0, 111, 238);
+  --color-base-blue-8: rgb(0, 92, 196);
+  --color-base-blue-9: rgb(0, 72, 153);
+  --color-base-blue-10: rgb(0, 51, 110);
+
+  --color-base-green-1: rgb(240, 253, 244);
+  --color-base-green-2: rgb(220, 252, 231);
+  --color-base-green-3: rgb(187, 247, 208);
+  --color-base-green-4: rgb(134, 239, 172);
+  --color-base-green-5: rgb(74, 222, 128);
+  --color-base-green-6: rgb(34, 197, 94);
+  --color-base-green-7: rgb(23, 201, 100);
+  --color-base-green-8: rgb(22, 163, 74);
+  --color-base-green-9: rgb(21, 128, 61);
+  --color-base-green-10: rgb(20, 83, 45);
+
+  --color-base-amber-1: rgb(255, 251, 235);
+  --color-base-amber-2: rgb(254, 243, 199);
+  --color-base-amber-3: rgb(253, 230, 138);
+  --color-base-amber-4: rgb(252, 211, 77);
+  --color-base-amber-5: rgb(251, 191, 36);
+  --color-base-amber-6: rgb(245, 158, 11);
+  --color-base-amber-7: rgb(217, 119, 6);
+  --color-base-amber-8: rgb(180, 83, 9);
+  --color-base-amber-9: rgb(146, 64, 14);
+  --color-base-amber-10: rgb(120, 53, 15);
+
+  --color-base-red-1: rgb(255, 241, 242);
+  --color-base-red-2: rgb(255, 228, 230);
+  --color-base-red-3: rgb(254, 205, 211);
+  --color-base-red-4: rgb(253, 164, 175);
+  --color-base-red-5: rgb(251, 113, 133);
+  --color-base-red-6: rgb(244, 63, 94);
+  --color-base-red-7: rgb(225, 29, 72);
+  --color-base-red-8: rgb(190, 24, 93);
+  --color-base-red-9: rgb(159, 18, 57);
+  --color-base-red-10: rgb(136, 19, 55);
+
+  --color-base-purple-1: rgb(250, 245, 255);
+  --color-base-purple-2: rgb(243, 232, 255);
+  --color-base-purple-3: rgb(233, 213, 255);
+  --color-base-purple-4: rgb(216, 180, 254);
+  --color-base-purple-5: rgb(192, 132, 252);
+  --color-base-purple-6: rgb(168, 85, 247);
+  --color-base-purple-7: rgb(147, 51, 234);
+  --color-base-purple-8: rgb(126, 34, 206);
+  --color-base-purple-9: rgb(88, 28, 135);
+  --color-base-purple-10: rgb(59, 7, 100);
+}

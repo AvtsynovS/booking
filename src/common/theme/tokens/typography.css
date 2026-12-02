@@ -1,0 +1,10 @@
+:root {
+  --text-xxs: 8px;
+  --text-xs: 10px;
+  --text-sm: 12px;
+  --text-s: 14px;
+  --text-m: 16px;
+  --text-l: 18px;
+  --text-xl: 20px;
+  --text-xxl: 22px;
+}

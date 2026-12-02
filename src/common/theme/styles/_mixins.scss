@@ -1,0 +1,31 @@
+@use './variables' as *;
+@use './breakpoints' as *;
+
+@mixin center-screen($direction) {
+  display: flex;
+
+  @if $direction == 'vertical' {
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 120px 0;
+
+    @include down(md) {
+      padding: $space-l 0;
+    }
+
+    @include up(lg) {
+      padding: $space-xxl 0;
+    }
+  } @else {
+    justify-content: center;
+    padding: 120px 60px;
+
+    @include down(md) {
+      padding: $space-l;
+    }
+
+    @include up(lg) {
+      padding: $space-xxl 60px;
+    }
+  }
+}

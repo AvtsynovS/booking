@@ -1,0 +1,75 @@
+:root,
+:root[data-theme='light'] {
+  /* ===== Base ===== */
+  --color-border-1: var(--color-base-grey-2);
+  --color-border-2: var(--color-base-grey-3);
+  --color-border-3: var(--color-base-grey-4);
+  --color-border-4: var(--color-base-grey-5);
+  --color-border-5: var(--color-base-grey-6);
+
+  --color-border-primary: var(--color-base-sky-8);
+  --color-border-primary-hover: var(--color-base-sky-9);
+
+  --color-border-secondary: var(--color-base-grey-3);
+  --color-border-success: var(--color-base-green-8);
+  --color-border-warning: var(--color-base-amber-8);
+  --color-border-error: var(--color-base-red-8);
+  /* Единый цвет обводки при фокусе (Tab) */
+  --color-border-focus: var(--color-base-sky-7);
+  --color-border-disabled: var(--color-base-grey-3);
+
+  /* ===== Semantic borders ===== */
+  --border-default: 1px solid var(--color-border-2);
+  --border-primary: 1px solid var(--color-border-primary);
+  --border-primary-hover: 1px solid var(--color-border-primary-hover);
+  --border-secondary: 1px solid var(--color-border-secondary);
+  --border-controls: 1px solid var(--color-border-4);
+  --border-subtle: 1px solid var(--color-border-1);
+  --border-strong: 1px solid var(--color-border-3);
+  --border-focus: 2px solid var(--color-border-focus);
+  --border-disabled: 1px solid var(--color-border-disabled);
+
+  /* ===== Components borders ===== */
+  --border-layout: 1px solid var(--color-border-4);
+  --border-divider: 1px solid var(--color-border-1);
+  --border-card: 1px solid var(--color-border-3);
+  --border-card-primary: 1px solid var(--color-border-2);
+  --border-input: 1px solid var(--color-border-3);
+}
+
+:root[data-theme='dark'] {
+  /* ===== Base ===== */
+  --color-border-1: var(--color-base-grey-8);
+  --color-border-2: var(--color-base-grey-7);
+  --color-border-3: var(--color-base-grey-6);
+  --color-border-4: var(--color-base-grey-5);
+  --color-border-5: var(--color-base-grey-4);
+
+  --color-border-primary: var(--color-base-sky-6);
+  --color-border-primary-hover: var(--color-base-sky-7);
+
+  --color-border-secondary: var(--color-base-grey-3);
+  --color-border-success: var(--color-base-green-4);
+  --color-border-warning: var(--color-base-amber-4);
+  --color-border-error: var(--color-base-red-4);
+  /* Единый цвет обводки при фокусе (Tab) */
+  --color-border-focus: var(--color-base-sky-5);
+  --color-border-disabled: var(--color-base-grey-3);
+
+  /* ===== Semantic borders ===== */
+  --border-default: 1px solid var(--color-border-2);
+  --border-primary: 1px solid var(--color-border-primary);
+  --border-primary-hover: 1px solid var(--color-border-primary-hover);
+  --border-secondary: 1px solid var(--color-border-secondary);
+  --border-controls: 1px solid var(--color-border-5);
+  --border-subtle: 1px solid var(--color-border-1);
+  --border-strong: 1px solid var(--color-border-3);
+  --border-focus: 2px solid var(--color-border-focus);
+
+  /* ===== Components borders ===== */
+  --border-layout: 1px solid var(--color-border-4);
+  --border-divider: 1px solid var(--color-border-1);
+  --border-card: 1px solid var(--color-border-2);
+  --border-card-primary: 1px solid var(--color-border-3);
+  --border-input: 1px solid var(--color-border-3);
+}

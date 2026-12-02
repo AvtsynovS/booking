@@ -1,0 +1,84 @@
+:root[data-theme='dark'] {
+  /* ===== Semantic layer ===== */
+  /* ===== Background surface colors ===== */
+  --color-bg-primary: var(--color-base-sky-8);
+  --color-bg-primary-hover: var(--color-base-sky-7);
+  --color-bg-primary-active: var(--color-base-sky-9);
+  --color-bg-primary-focus: var(--color-base-sky-7);
+  --color-bg-primary-selected: var(--color-base-sky-9);
+  /* Мягкий фон (например, выбранная строка таблицы) */
+  --color-bg-primary-subtle: var(--color-base-sky-1);
+  --color-bg-primary-subtle-hover: var(--color-base-sky-2);
+  --color-bg-disabled: var(--color-base-grey-2);
+  --color-bg-layout: var(--color-base-black);
+  --color-bg-container: var(--color-base-grey-2);
+  --color-bg-elevated: var(--color-base-grey-7);
+
+  --color-item-bg-hover: var(--color-base-grey-8);
+  --color-item-bg-active: var(--color-base-grey-9);
+  --color-item-bg-active-hover: var(--color-base-grey-8);
+
+  --color-scrollbar-bg-track: var(--color-base-grey-9);
+  --color-scrollbar-bg-thumb: var(--color-base-grey-7);
+  --color-scrollbar-bg-thumb-hover: var(--color-base-grey-6);
+
+  --color-surface-white: var(--color-base-white);
+  --color-surface-black: var(--color-base-black);
+  --color-surface-default: var(--color-base-grey-10);
+  --color-surface-default-subtle: var(--color-base-grey-9);
+  --color-surface-primary: var(--color-base-sky-2);
+  --color-surface-primary-subtle: var(--color-base-sky-1);
+  --color-surface-secondary: var(--color-base-grey-9);
+  --color-surface-accent: var(--color-base-sky-9);
+  --color-surface-tertiary: var(--color-base-grey-8);
+  --color-surface-disabled: var(--color-base-grey-5);
+
+  /* ===== Text colors ===== */
+  --color-text-white: var(--color-base-white);
+  --color-text-black: var(--color-base-black);
+  --color-text: var(--color-base-grey-1);
+  --color-text-heading: var(--color-base-grey-2);
+  --color-text-primary: var(--color-base-sky-2);
+  --color-text-primary-hover: var(--color-base-sky-1);
+  --color-text-primary-active: var(--color-base-sky-3);
+  --color-text-primary-focus: var(--color-base-sky-2);
+  --color-text-primary-selected: var(--color-base-sky-3);
+  --color-text-on-primary: var(--color-base-grey-1);
+  --color-text-secondary: var(--color-base-grey-2);
+  --color-text-link: var(--color-base-sky-5);
+  --color-text-link-hover: var(--color-base-sky-4);
+  --color-text-link-active: var(--color-base-sky-6);
+  --color-text-tertiary: var(--color-base-grey-6);
+  --color-text-description: var(--color-base-grey-6);
+  --color-text-placeholder: var(--color-base-grey-5);
+  --color-text-disabled: var(--color-base-grey-5);
+
+  /* ===== Overlay ===== */
+  --color-overlay-subtle: rgba(255, 255, 255, 0.05);
+  --color-overlay-medium: rgba(255, 255, 255, 0.16);
+  --color-overlay-strong: rgba(255, 255, 255, 0.24);
+  --color-overlay-extra: rgba(255, 255, 255, 0.6);
+  --color-overlay-blackout: rgba(255, 255, 255, 0.96);
+
+  /* ===== Statuses ===== */
+  --color-success-bg: var(--color-base-green-2);
+  --color-success-text: var(--color-base-green-9);
+
+  --color-warning-bg: var(--color-base-amber-2);
+  --color-warning-text: var(--color-base-amber-9);
+
+  --color-error-bg: var(--color-base-red-2);
+  --color-error-text: var(--color-base-red-9);
+
+  /* ===== Components ===== */
+  --color-button-primary: var(--color-text-on-primary);
+  --color-button-bg-primary: var(--color-bg-primary);
+  --color-button-bg-primary-hover: var(--color-bg-primary-hover);
+  --color-button-bg-primary-active: var(--color-bg-primary-active);
+  --color-button-bg-primary-focus: var(--color-bg-primary-focus);
+
+  --color-tabs-text: var(--color-text-primary);
+  --color-tabs-text-hover: var(--color-text-primary-hover);
+  --color-tabs-text-active: var(--color-text-primary-active);
+  --color-tabs-text-selected: var(--color-text-primary-selected);
+}
