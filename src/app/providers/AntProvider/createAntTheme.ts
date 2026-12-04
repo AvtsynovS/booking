@@ -13,6 +13,7 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
   const styles = getComputedStyle(document.documentElement);
 
   const cssVar = (name: string) => styles.getPropertyValue(name).trim();
+  const cssNumber = (name: string) => parseFloat(cssVar(name));
 
   return {
     algorithm:
@@ -21,7 +22,16 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
         : antdTheme.defaultAlgorithm,
     token: {
       fontSize: 16,
+
+      // Радиусы из CSS-переменных (единый источник с SCSS)
+      borderRadiusXS: cssNumber('--radius-xs'), // 2
+      borderRadiusSM: cssNumber('--radius-sm'), // 6
+      borderRadius: cssNumber('--radius'), // 8 (кнопки, инпуты, селекты)
+      borderRadiusLG: cssNumber('--radius-lg'), // 10 (карточки, модалки, поповеры)
+      borderRadiusOuter: cssNumber('--radius-sm'), // 6 (выпадающие списки)
+
       // Семантические токены
+
       // Главный акцентный цвет (Primary)
       colorPrimary: cssVar('--color-text-primary'),
       colorPrimaryHover: cssVar('--color-bg-primary-hover'),
@@ -63,7 +73,7 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
 
       // Состояние Disabled и границы
       colorBgContainerDisabled: cssVar('--color-bg-disabled'),
-      colorBorder: cssVar('--color-border-disabled'), // или ваша базовая граница
+      colorBorder: cssVar('--color-border-base'), // или ваша базовая граница
       controlOutline: cssVar('--color-border-focus'), // обводка при фокусе (Tab)
 
       // Статусы (передаем полные триады: текст, фон, рамка)
@@ -81,6 +91,9 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
 
       // Оверлеи (затемнение модалок)
       colorBgMask: cssVar('--color-overlay-extra'),
+
+      // Цвет рамок карточек и Divider
+      colorBorderSecondary: cssVar('--color-border-secondary'),
     },
     // Компонентные токены, разрешены семантические
     components: {
@@ -89,7 +102,7 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
         colorPrimary: cssVar('--color-button-bg-primary'),
         colorPrimaryHover: cssVar('--color-button-bg-primary-hover'),
         colorPrimaryActive: cssVar('--color-button-bg-primary-active'),
-        primaryColor: cssVar('--color-button-primary'), // цвет текста на primary-кнопке
+        primaryColor: cssVar('--color-button-text-on-primary'), // цвет текста на primary-кнопке
         textTextColor: cssVar('--color-text'),
         textTextHoverColor: cssVar('--color-text-primary-hover'),
         textTextActiveColor: cssVar('--color-text-primary-active'),
@@ -100,6 +113,9 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
         rowSelectedHoverBg: cssVar('--color-bg-primary-subtle-hover'),
       },
       Tabs: getTabsTokens(cssVar),
+      Typography: {
+        titleMarginBottom: '0.2em',
+      },
     },
   };
 };

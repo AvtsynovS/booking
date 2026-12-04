@@ -29,3 +29,12 @@
     }
   }
 }
+
+@mixin container {
+  display: flex;
+  flex-direction: column;
+  gap: $space-l;
+
+  padding: $space-l $space-xl;
+  border-radius: $radius-xl;
+}

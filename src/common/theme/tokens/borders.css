@@ -7,6 +7,7 @@
   --color-border-4: var(--color-base-grey-5);
   --color-border-5: var(--color-base-grey-6);
 
+  --color-border-base: var(--color-border-2);
   --color-border-primary: var(--color-base-sky-8);
   --color-border-primary-hover: var(--color-base-sky-9);
 
@@ -19,7 +20,7 @@
   --color-border-disabled: var(--color-base-grey-3);
 
   /* ===== Semantic borders ===== */
-  --border-default: 1px solid var(--color-border-2);
+  --border-base: 1px solid var(--color-border-base);
   --border-primary: 1px solid var(--color-border-primary);
   --border-primary-hover: 1px solid var(--color-border-primary-hover);
   --border-secondary: 1px solid var(--color-border-secondary);
@@ -45,6 +46,7 @@
   --color-border-4: var(--color-base-grey-5);
   --color-border-5: var(--color-base-grey-4);
 
+  --color-border-base: var(--color-border-2);
   --color-border-primary: var(--color-base-sky-6);
   --color-border-primary-hover: var(--color-base-sky-7);
 
@@ -57,7 +59,7 @@
   --color-border-disabled: var(--color-base-grey-3);
 
   /* ===== Semantic borders ===== */
-  --border-default: 1px solid var(--color-border-2);
+  --border-base: 1px solid var(--color-border-base);
   --border-primary: 1px solid var(--color-border-primary);
   --border-primary-hover: 1px solid var(--color-border-primary-hover);
   --border-secondary: 1px solid var(--color-border-secondary);

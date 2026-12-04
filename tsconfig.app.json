@@ -18,6 +18,7 @@
       "@common/ui-kit": ["./src/common/ui-kit"],
       "@common/types": ["./src/common/ui-kit/types"],
       "@modules/main": ["./src/modules/main"],
+      "@modules/apartments": ["./src/modules/apartments"],
       "@shared": ["./src/shared"]
     },
 
