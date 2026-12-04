@@ -25,19 +25,20 @@
 
   --color-surface-white: var(--color-base-white);
   --color-surface-black: var(--color-base-black);
+  --color-base-white-or-black: var(--color-base-white);
   --color-surface-default: var(--color-base-grey-1);
   --color-surface-default-subtle: var(--color-base-grey-2);
   --color-surface-primary: var(--color-base-sky-2);
   --color-surface-primary-subtle: var(--color-base-sky-1);
-  --color-surface-secondary: var(--color-base-grey-2);
-  --color-surface-tertiary: var(--color-base-grey-3);
-  --color-surface-disabled: var(--color-base-grey-5);
+  --color-surface-secondary: var(--color-base-grey-4);
+  --color-surface-tertiary: var(--color-base-grey-5);
+  --color-surface-disabled: var(--color-base-grey-3);
 
   /* ===== Text colors ===== */
   --color-text-white: var(--color-base-white);
   --color-text-black: var(--color-base-black);
   --color-text: var(--color-base-grey-10);
-  --color-text-heading: var(--color-base-black);
+  --color-text-heading: var(--color-base-grey-9);
   --color-text-primary: var(--color-base-sky-8);
   --color-text-primary-hover: var(--color-base-sky-6);
   --color-text-primary-active: var(--color-base-sky-9);
@@ -71,6 +72,7 @@
   --color-error-text: var(--color-base-red-9);
 
   /* ===== Components ===== */
+  --color-button-text-on-primary: var(--color-text-on-primary);
   /* Переменные компонентов должны использовать семантические переменные */
   --color-button-primary: var(--color-text-on-primary);
   --color-button-bg-primary: var(--color-bg-primary);

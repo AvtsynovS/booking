@@ -11,7 +11,7 @@
   --color-bg-primary-subtle-hover: var(--color-base-sky-2);
   --color-bg-disabled: var(--color-base-grey-2);
   --color-bg-layout: var(--color-base-black);
-  --color-bg-container: var(--color-base-grey-2);
+  --color-bg-container: var(--color-base-grey-9);
   --color-bg-elevated: var(--color-base-grey-7);
 
   --color-item-bg-hover: var(--color-base-grey-8);
@@ -24,14 +24,14 @@
 
   --color-surface-white: var(--color-base-white);
   --color-surface-black: var(--color-base-black);
+  --color-base-white-or-black: var(--color-base-black);
   --color-surface-default: var(--color-base-grey-10);
   --color-surface-default-subtle: var(--color-base-grey-9);
   --color-surface-primary: var(--color-base-sky-2);
   --color-surface-primary-subtle: var(--color-base-sky-1);
-  --color-surface-secondary: var(--color-base-grey-9);
-  --color-surface-accent: var(--color-base-sky-9);
-  --color-surface-tertiary: var(--color-base-grey-8);
-  --color-surface-disabled: var(--color-base-grey-5);
+  --color-surface-secondary: var(--color-base-grey-8);
+  --color-surface-tertiary: var(--color-base-grey-7);
+  --color-surface-disabled: var(--color-base-grey-9);
 
   /* ===== Text colors ===== */
   --color-text-white: var(--color-base-white);
@@ -71,6 +71,7 @@
   --color-error-text: var(--color-base-red-9);
 
   /* ===== Components ===== */
+  --color-button-text-on-primary: var(--color-text-on-primary);
   --color-button-primary: var(--color-text-on-primary);
   --color-button-bg-primary: var(--color-bg-primary);
   --color-button-bg-primary-hover: var(--color-bg-primary-hover);

@@ -1,0 +1,13 @@
+@use './variables' as *;
+
+:root {
+  --space-xxxs: #{$space-xxxs};
+  --space-xxs: #{$space-xxs};
+  --space-xs: #{$space-xs};
+  --space-s: #{$space-s};
+  --space-m: #{$space-m};
+  --space-l: #{$space-l};
+  --space-xl: #{$space-xl};
+  --space-xxl: #{$space-xxl};
+  --space-xxxl: #{$space-xxxl};
+}

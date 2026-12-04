@@ -19,7 +19,7 @@ const PROHIBITED_PATH_GROUPS = [
   '../**/common',
 ];
 
-const MODULES = ['main'];
+const MODULES = ['main', 'apartments'];
 
 const getTargets = (module) => {
   return MODULES.filter((target) => target !== module).map(

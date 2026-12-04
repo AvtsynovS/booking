@@ -1,0 +1,10 @@
+@use './variables' as *;
+
+:root {
+  --radius-xs: #{$radius-xs};
+  --radius-sm: #{$radius-sm};
+  --radius: #{$radius-base};
+  --radius-lg: #{$radius-lg};
+  --radius-xl: #{$radius-xl};
+  --radius-full: #{$radius-full};
+}

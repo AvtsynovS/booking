@@ -7,3 +7,10 @@ $space-l: 20px;
 $space-xl: 24px;
 $space-xxl: 32px;
 $space-xxxl: 48px;
+
+$radius-xs: 2px; // мелкие элементы (чекбоксы, индикаторы)
+$radius-sm: 6px; // компактные кнопки, теги, списки
+$radius-base: 8px; // базовый радиус (кнопки, инпуты, селекты)
+$radius-lg: 10px; // карточки (Card, Modal, Drawer)
+$radius-xl: 12px; // крупные контейнеры страниц
+$radius-full: 9999px;

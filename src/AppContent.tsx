@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router';
 
-import { HomePage } from '@modules/main';
+import { ApartmentsPage } from '@modules/apartments';
+// import { HomePage } from '@modules/main';
 import { AppLayout, ErrorPage } from '@shared';
 
 import { MainHeader, MainSidebar } from './shared/components';
@@ -15,7 +16,7 @@ export const AppContent = () => {
             <AppLayout header={<MainHeader />} sidebar={<MainSidebar />} />
           }
         >
-          <Route index element={<HomePage />} />
+          <Route index element={<ApartmentsPage />} />
           <Route path="*" element={<ErrorPage />} />
         </Route>
       </Routes>
