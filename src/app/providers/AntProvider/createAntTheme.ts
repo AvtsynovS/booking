@@ -73,7 +73,7 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
 
       // Состояние Disabled и границы
       colorBgContainerDisabled: cssVar('--color-bg-disabled'),
-      colorBorder: cssVar('--color-border-base'), // или ваша базовая граница
+      colorBorder: cssVar('--color-border-base'),
       controlOutline: cssVar('--color-border-focus'), // обводка при фокусе (Tab)
 
       // Статусы (передаем полные триады: текст, фон, рамка)
@@ -106,11 +106,6 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
         textTextColor: cssVar('--color-text'),
         textTextHoverColor: cssVar('--color-text-primary-hover'),
         textTextActiveColor: cssVar('--color-text-primary-active'),
-      },
-
-      Table: {
-        rowSelectedBg: cssVar('--color-bg-primary-subtle'),
-        rowSelectedHoverBg: cssVar('--color-bg-primary-subtle-hover'),
       },
       Tabs: getTabsTokens(cssVar),
       Typography: {
