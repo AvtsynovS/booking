@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 
 import { Col, Row } from '@common/ui-kit';
-import { Filter, Search, useDebounceFn } from '@shared';
+import { Container, Filter, Search, useDebounceFn } from '@shared';
 
 import { CITIES, mockApartments } from '../../constants/mocks';
 
@@ -60,34 +60,36 @@ export const DataToolbar = () => {
   }, [apartments.length]);
 
   return (
-    <Row gutter={[16, 8]}>
-      <Col xs={24} md={16} lg={18}>
-        <Search
-          placeholder={'Введите адрес'}
-          allowClear
-          // TODO пока идет запрос
-          disabled={false}
-          loading={false}
-          onSearch={handleSearch}
-          onChange={handleSearchChange}
-        />
-      </Col>
-      <Col xs={24} md={8} lg={6}>
-        <Filter
-          mode="tags"
-          defaultActiveFirstOption
-          options={options}
-          baseOption={options[0]}
-          showSearch={{
-            optionFilterProp: 'label',
-          }}
-          maxTagPlaceholder={(omittedValues) => `+${omittedValues.length}`}
-          maxTagCount="responsive"
-          allowClear
-          onChange={handleFilterChange}
-          emptyDescription={'Ничего не найдено'}
-        />
-      </Col>
-    </Row>
+    <Container>
+      <Row gutter={[16, 8]}>
+        <Col xs={24} md={16} lg={18}>
+          <Search
+            placeholder={'Введите адрес'}
+            allowClear
+            // TODO пока идет запрос
+            disabled={false}
+            loading={false}
+            onSearch={handleSearch}
+            onChange={handleSearchChange}
+          />
+        </Col>
+        <Col xs={24} md={8} lg={6}>
+          <Filter
+            mode="tags"
+            defaultActiveFirstOption
+            options={options}
+            baseOption={options[0]}
+            showSearch={{
+              optionFilterProp: 'label',
+            }}
+            maxTagPlaceholder={(omittedValues) => `+${omittedValues.length}`}
+            maxTagCount="responsive"
+            allowClear
+            onChange={handleFilterChange}
+            emptyDescription={'Ничего не найдено'}
+          />
+        </Col>
+      </Row>
+    </Container>
   );
 };

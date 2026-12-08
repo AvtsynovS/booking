@@ -1,4 +1,5 @@
 import { borderRadius, fontSize, lineHeight, spaces } from '../constants';
+import { shadows } from '../constants/shadows';
 
 export const theme = {
   colors: {
@@ -30,4 +31,5 @@ export const theme = {
   fontSize: fontSize,
   radius: borderRadius,
   lineHeight: lineHeight,
+  shadows: shadows,
 };

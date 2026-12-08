@@ -15,9 +15,9 @@
   --color-bg-container: var(--color-base-grey-2);
   --color-bg-elevated: var(--color-base-grey-3);
 
-  --color-item-bg-hover: var(--color-base-sky-2);
-  --color-item-bg-active: var(--color-base-sky-3);
-  --color-item-bg-active-hover: var(--color-base-sky-2);
+  --color-item-bg-hover: var(--color-base-sky-1);
+  --color-item-bg-active: var(--color-base-sky-2);
+  --color-item-bg-active-hover: var(--color-base-sky-3);
 
   --color-scrollbar-bg-track: var(--color-base-grey-3);
   --color-scrollbar-bg-thumb: var(--color-base-grey-6);

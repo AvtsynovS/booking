@@ -9,6 +9,7 @@ export {
   Row,
   Layout,
   Select,
+  Table,
   Typography,
 } from 'antd';
 

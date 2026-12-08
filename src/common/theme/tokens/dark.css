@@ -15,8 +15,8 @@
   --color-bg-elevated: var(--color-base-grey-7);
 
   --color-item-bg-hover: var(--color-base-grey-8);
-  --color-item-bg-active: var(--color-base-grey-9);
-  --color-item-bg-active-hover: var(--color-base-grey-8);
+  --color-item-bg-active: var(--color-base-grey-7);
+  --color-item-bg-active-hover: var(--color-base-grey-6);
 
   --color-scrollbar-bg-track: var(--color-base-grey-9);
   --color-scrollbar-bg-thumb: var(--color-base-grey-7);
@@ -39,7 +39,7 @@
   --color-text: var(--color-base-grey-1);
   --color-text-heading: var(--color-base-grey-2);
   --color-text-primary: var(--color-base-sky-2);
-  --color-text-primary-hover: var(--color-base-sky-1);
+  --color-text-primary-hover: var(--color-base-sky-10);
   --color-text-primary-active: var(--color-base-sky-3);
   --color-text-primary-focus: var(--color-base-sky-2);
   --color-text-primary-selected: var(--color-base-sky-3);
@@ -68,7 +68,7 @@
   --color-warning-text: var(--color-base-amber-9);
 
   --color-error-bg: var(--color-base-red-2);
-  --color-error-text: var(--color-base-red-9);
+  --color-error-text: var(--color-base-red-5);
 
   /* ===== Components ===== */
   --color-button-text-on-primary: var(--color-text-on-primary);
