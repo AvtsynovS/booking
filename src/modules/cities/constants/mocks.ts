@@ -1,0 +1,58 @@
+import type { ICity } from '../types/mockTypes';
+
+export const mockCities: ICity[] = [
+  {
+    id: 1,
+    name: 'Москва',
+    code: 'MSK',
+    apartmentsCount: 120,
+    avgPrice: 4800,
+    bookingsCount: 3567,
+    status: 'high',
+  },
+  {
+    id: 2,
+    name: 'Воронеж',
+    code: 'VRN',
+    apartmentsCount: 98,
+    avgPrice: 3800,
+    bookingsCount: 2567,
+    status: 'high',
+  },
+  {
+    id: 3,
+    name: 'Санкт-Петербург',
+    code: 'SPB',
+    apartmentsCount: 28,
+    avgPrice: 4000,
+    bookingsCount: 125,
+    status: 'low',
+  },
+  {
+    id: 4,
+    name: 'Новосибирск',
+    code: 'NSK',
+    apartmentsCount: 27,
+    avgPrice: 3200,
+    bookingsCount: 1286,
+    status: 'medium',
+  },
+  {
+    id: 5,
+    name: 'Сочи',
+    code: 'SOC',
+    apartmentsCount: 36,
+    avgPrice: 5800,
+    bookingsCount: 5326,
+    status: 'peak',
+  },
+  {
+    id: 6,
+    name: 'Севастополь',
+    code: 'SEV',
+    apartmentsCount: 67,
+    avgPrice: 3350,
+    bookingsCount: 4897,
+    status: 'peak',
+  },
+];

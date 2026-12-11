@@ -1,4 +1,4 @@
-# dia-calc-front
+# booking-front
 
 ### Стек технологий
 

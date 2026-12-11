@@ -107,6 +107,9 @@ export const createAntdTheme = (theme: SupportedThemeType): ThemeConfig => {
         textTextHoverColor: cssVar('--color-text-primary-hover'),
         textTextActiveColor: cssVar('--color-text-primary-active'),
       },
+      Menu: {
+        activeBarBorderWidth: 0,
+      },
       Tabs: getTabsTokens(cssVar),
       Typography: {
         titleMarginBottom: '0.2em',

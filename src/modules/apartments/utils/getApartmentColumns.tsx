@@ -1,7 +1,12 @@
+import { Tag, Typography } from '@common/ui-kit';
 import { MenuDropdown, type SortsType } from '@shared';
 
-import type { IApartment } from '../types/mockTypes';
+import { getApartmentStatus } from './getApartmentStatus';
+
+import type { ApartmentStatus, IApartment } from '../types/mockTypes';
 import type { ItemType, MenuInfo, TableColumnsType } from '@common/types';
+
+const { Link } = Typography;
 
 type ColumnProps<T extends object> = {
   actions: ItemType[];
@@ -33,7 +38,7 @@ export const getApartmentColumns = ({
       key: 'address',
       title: 'Адрес',
       dataIndex: 'address',
-      render: (text: string) => <a>{text}</a>,
+      render: (text: string) => <Link>{text}</Link>,
       sorter: (a, b) => a.address.localeCompare(b.address),
       sortOrder: sort?.columnKey === 'address' ? sort.order : null,
       hidden: !visibleColumns.includes('address'),
@@ -58,6 +63,11 @@ export const getApartmentColumns = ({
       key: 'status',
       title: 'Статус',
       dataIndex: 'status',
+      render: (status: ApartmentStatus) => {
+        const { label, color } = getApartmentStatus(status);
+
+        return <Tag color={color}>{label}</Tag>;
+      },
       sorter: (a, b) => a.status.localeCompare(b.status),
       sortOrder: sort?.columnKey === 'status' ? sort.order : null,
       hidden: !visibleColumns.includes('status'),

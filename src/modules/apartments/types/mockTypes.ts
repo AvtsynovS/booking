@@ -4,5 +4,7 @@ export interface IApartment {
   id: number;
   price: number;
   rooms: number;
-  status: string;
+  status: ApartmentStatus;
 }
+
+export type ApartmentStatus = 'booked' | 'free';

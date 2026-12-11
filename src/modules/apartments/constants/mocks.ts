@@ -32,7 +32,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Пятницкая, 12, кв. 24',
     rooms: 2,
     price: 4500,
-    status: 'Забронировано',
+    status: 'booked',
   },
   {
     id: 2,
@@ -40,7 +40,7 @@ export const mockApartments: IApartment[] = [
     address: 'Красная Площадь, 1',
     rooms: 1,
     price: 45000,
-    status: 'Свободна',
+    status: 'free',
   },
   {
     id: 3,
@@ -48,7 +48,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Северная, 56/2, кв. 213',
     rooms: 1,
     price: 4000,
-    status: 'Забронировано',
+    status: 'booked',
   },
   {
     id: 4,
@@ -56,7 +56,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. 45 Стрелковой Дивизии, 40, кв. 41',
     rooms: 1,
     price: 2800,
-    status: 'Свободна',
+    status: 'free',
   },
   {
     id: 5,
@@ -64,7 +64,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Кремлевская, 4, кв. 112',
     rooms: 3,
     price: 4500,
-    status: 'Свободна',
+    status: 'free',
   },
   {
     id: 6,
@@ -72,7 +72,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Урицкого, 19, кв. 127',
     rooms: 2,
     price: 3800,
-    status: 'Свободна',
+    status: 'free',
   },
   {
     id: 7,
@@ -80,7 +80,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Рыбачья, 191, кв. 124',
     rooms: 1,
     price: 4200,
-    status: 'Забронировано',
+    status: 'booked',
   },
   {
     id: 8,
@@ -88,7 +88,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Газовая, 281, кв. 15',
     rooms: 2,
     price: 5200,
-    status: 'Свободна',
+    status: 'free',
   },
   {
     id: 9,
@@ -96,7 +96,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Васильковая, 12, кв. 204',
     rooms: 1,
     price: 3000,
-    status: 'Забронировано',
+    status: 'booked',
   },
   {
     id: 10,
@@ -104,7 +104,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Рыбачья, 191, кв. 124',
     rooms: 1,
     price: 4200,
-    status: 'Свободна',
+    status: 'free',
   },
   {
     id: 11,
@@ -112,7 +112,7 @@ export const mockApartments: IApartment[] = [
     address: 'ул. Павловская, 21, кв. 129',
     rooms: 3,
     price: 7200,
-    status: 'Забронировано',
+    status: 'booked',
   },
   {
     id: 12,
@@ -120,6 +120,6 @@ export const mockApartments: IApartment[] = [
     address: 'пл. Ленина, 1, кв. 1',
     rooms: 2,
     price: 6000,
-    status: 'Забронировано',
+    status: 'booked',
   },
 ];

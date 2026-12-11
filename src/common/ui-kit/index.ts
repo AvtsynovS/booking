@@ -11,6 +11,7 @@ export {
   Menu,
   Select,
   Table,
+  Tag,
   Typography,
 } from 'antd';
 
