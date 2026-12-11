@@ -32,7 +32,7 @@
 .appSidebar {
   grid-area: sidebar;
 
-  height: 100%;
+  height: calc(100% - 60px);
   border-right: var(--border-strong);
   background-color: var(--color-surface-default-subtle);
 }
