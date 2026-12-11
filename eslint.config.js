@@ -19,7 +19,7 @@ const PROHIBITED_PATH_GROUPS = [
   '../**/common',
 ];
 
-const MODULES = ['main', 'apartments'];
+const MODULES = ['main', 'apartments', 'bookings', 'cities', 'settings'];
 
 const getTargets = (module) => {
   return MODULES.filter((target) => target !== module).map(
@@ -48,6 +48,7 @@ export default tseslint.config(
         alias: {
           map: [
             ['@app', './src/app'],
+            ['@app/routes', './src/app/routes'],
             ['@common/constants', './src/common/constants'],
             ['@common/data-access', './src/common/data-access'],
             ['@common/services', './src/common/services'],

@@ -7,6 +7,7 @@ import { Button, Flex, Layout, Typography } from '@common/ui-kit';
 
 import { ChevronLeftIcon, ChevronRightIcon } from '../../assets';
 import { useDevice } from '../../hooks';
+import { MainMenu } from './MainMenu/MainMenu';
 import styles from './MainSidebar.module.scss';
 
 const { Sider } = Layout;
@@ -64,7 +65,7 @@ export const MainSidebar = () => {
           icon={collapsed ? <ChevronRightIcon /> : <ChevronLeftIcon />}
         />
       </Flex>
-      Меню
+      <MainMenu collapsed={collapsed} />
     </Sider>
   );
 };
