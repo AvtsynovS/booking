@@ -9,6 +9,7 @@
     "forceConsistentCasingInFileNames": true,
     "paths": {
       "@app": ["./src/app"],
+      "@app/routes": ["./src/app/routes"],
       "@common/constants": ["./src/common/constants"],
       "@common/data-access": ["./src/common/data-access"],
       "@common/services": ["./src/common/services"],
@@ -19,6 +20,9 @@
       "@common/types": ["./src/common/ui-kit/types"],
       "@modules/main": ["./src/modules/main"],
       "@modules/apartments": ["./src/modules/apartments"],
+      "@modules/bookings": ["./src/modules/bookings"],
+      "@modules/cities": ["./src/modules/cities"],
+      "@modules/settings": ["./src/modules/settings"],
       "@shared": ["./src/shared"]
     },
 

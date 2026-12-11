@@ -8,6 +8,7 @@ export {
   Grid,
   Row,
   Layout,
+  Menu,
   Select,
   Table,
   Typography,
