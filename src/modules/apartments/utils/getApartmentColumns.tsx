@@ -1,9 +1,13 @@
 import { Tag, Typography } from '@common/ui-kit';
-import { MenuDropdown, type SortsType } from '@shared';
+import {
+  MenuDropdown,
+  type NumberFormatConfigType,
+  type SortsType,
+} from '@shared';
 
 import { getApartmentStatus } from './getApartmentStatus';
 
-import type { ApartmentStatus, IApartment } from '../types/mockTypes';
+import type { ApartmentStatus, IApartment } from '../types/dto';
 import type { ItemType, MenuInfo, TableColumnsType } from '@common/types';
 
 const { Link } = Typography;
@@ -12,6 +16,7 @@ type ColumnProps<T extends object> = {
   actions: ItemType[];
   visibleColumns: (keyof T)[];
   sorts?: SortsType<T>;
+  format: (value: number, config?: NumberFormatConfigType) => string;
   onAction: (key: string, id: number) => void;
 };
 
@@ -19,6 +24,7 @@ export const getApartmentColumns = ({
   actions,
   visibleColumns,
   sorts,
+  format,
   onAction,
 }: ColumnProps<IApartment>): TableColumnsType<IApartment> => {
   const sort = Array.isArray(sorts) ? sorts[0] : sorts;
@@ -55,6 +61,8 @@ export const getApartmentColumns = ({
       key: 'price',
       title: 'Цена',
       dataIndex: 'price',
+      render: (_, { price }) =>
+        format(price, { type: 'currency', country: 'RU' }),
       sorter: (a, b) => a.price - b.price,
       sortOrder: sort?.columnKey === 'price' ? sort.order : null,
       hidden: !visibleColumns.includes('price'),

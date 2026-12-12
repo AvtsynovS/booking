@@ -1,16 +1,19 @@
 import { useMemo, useState } from 'react';
 
 import { Button, Flex, Select, Table } from '@common/ui-kit';
-import { Container, type OnTableChange, type SortsType, spaces } from '@shared';
+import { Container, spaces, useNumberFormat } from '@shared';
 
 import { columnKeys, tableActions } from '../../constants/constants';
 import { mockApartments } from '../../constants/mocks';
 import { getApartmentColumns } from '../../utils/getApartmentColumns';
 import styles from './ApartmentsContent.module.scss';
 
-import type { IApartment } from '../../types/mockTypes';
+import type { IApartment } from '../../types/dto';
+import type { OnTableChange, SortsType } from '@shared';
 
 export const ApartmentsContent = () => {
+  const format = useNumberFormat();
+
   const allColumnKeys = useMemo(
     () => columnKeys.map(({ value }) => value as keyof IApartment),
     [],
@@ -26,9 +29,10 @@ export const ApartmentsContent = () => {
         sorts: sortedInfo,
         visibleColumns,
         actions: tableActions,
+        format,
         onAction: () => {},
       }),
-    [sortedInfo, visibleColumns],
+    [format, sortedInfo, visibleColumns],
   );
 
   const handleVisibleChange = (value: (keyof IApartment)[]) => {

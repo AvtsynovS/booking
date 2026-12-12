@@ -1,11 +1,12 @@
-import type { IApartment } from '../types/mockTypes';
+import type { IApartmentsStatistics } from '../types/dto';
+import type { IApartment } from '../types/dto';
 
-export const apartmentMockStats = [
-  { id: 1, value: 126, description: 'Всего квартир' },
-  { id: 2, value: 70, description: 'Забронировано' },
-  { id: 3, value: 221, description: 'Броней в год' },
-  { id: 4, value: 754000, description: 'Годовой доход' },
-];
+export const apartmentMockStats: IApartmentsStatistics = {
+  annualRevenue: 754000,
+  bookedApartments: 70,
+  totalApartments: 126,
+  yearlyBookings: 221,
+};
 
 export const CITIES = [
   {
