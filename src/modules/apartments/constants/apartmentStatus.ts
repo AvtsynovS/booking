@@ -1,4 +1,4 @@
-import type { ApartmentStatus } from '../types/mockTypes';
+import type { ApartmentStatus } from '../types/dto';
 
 type TagType = { color: string; label: string };
 

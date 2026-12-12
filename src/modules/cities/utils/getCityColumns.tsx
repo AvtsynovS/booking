@@ -1,10 +1,11 @@
 import { Tag, Typography } from '@common/ui-kit';
-import { MenuDropdown, type SortsType } from '@shared';
+import { MenuDropdown } from '@shared';
 
 import { getCityStatus } from './getCityStatus';
 
 import type { CityStatus, ICity } from '../types/mockTypes';
 import type { ItemType, MenuInfo, TableColumnsType } from '@common/types';
+import type { NumberFormatConfigType, SortsType } from '@shared';
 
 const { Link } = Typography;
 
@@ -12,6 +13,7 @@ type ColumnProps<T extends object> = {
   actions: ItemType[];
   visibleColumns: (keyof T)[];
   sorts?: SortsType<T>;
+  format: (value: number, config?: NumberFormatConfigType) => string;
   onAction: (key: string, id: number) => void;
 };
 
@@ -19,6 +21,7 @@ export const getCityColumns = ({
   actions,
   visibleColumns,
   sorts,
+  format,
   onAction,
 }: ColumnProps<ICity>): TableColumnsType<ICity> => {
   const sort = Array.isArray(sorts) ? sorts[0] : sorts;
@@ -39,6 +42,8 @@ export const getCityColumns = ({
       key: 'apartmentsCount',
       title: 'Квартиры',
       dataIndex: 'apartmentsCount',
+      render: (_, { apartmentsCount }) =>
+        format(apartmentsCount, { type: 'number', country: 'RU' }),
       sorter: (a, b) => a.apartmentsCount - b.apartmentsCount,
       sortOrder: sort?.columnKey === 'apartmentsCount' ? sort.order : null,
       hidden: !visibleColumns.includes('apartmentsCount'),
@@ -47,6 +52,8 @@ export const getCityColumns = ({
       key: 'bookingsCount',
       title: 'Брони',
       dataIndex: 'bookingsCount',
+      render: (_, { bookingsCount }) =>
+        format(bookingsCount, { type: 'number', country: 'RU' }),
       sorter: (a, b) => a.bookingsCount - b.bookingsCount,
       sortOrder: sort?.columnKey === 'bookingsCount' ? sort.order : null,
       hidden: !visibleColumns.includes('bookingsCount'),
@@ -55,6 +62,8 @@ export const getCityColumns = ({
       key: 'avgPrice',
       title: 'Ср. чек',
       dataIndex: 'avgPrice',
+      render: (_, { avgPrice }) =>
+        format(avgPrice, { type: 'currency', country: 'RU' }),
       sorter: (a, b) => a.avgPrice - b.avgPrice,
       sortOrder: sort?.columnKey === 'avgPrice' ? sort.order : null,
       hidden: !visibleColumns.includes('avgPrice'),

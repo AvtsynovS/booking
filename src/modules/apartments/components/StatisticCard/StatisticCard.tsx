@@ -4,7 +4,7 @@ const { Text } = Typography;
 
 type StatisticCardProps = {
   description: string;
-  value: number;
+  value: string;
 };
 
 // TODO (savtsynov) сделать универсальный компонент добавить иконку в title

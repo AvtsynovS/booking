@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 
 import { Button, Flex, Select, Table } from '@common/ui-kit';
-import { Container, type OnTableChange, type SortsType, spaces } from '@shared';
+import { Container, spaces, useNumberFormat } from '@shared';
 
 import { cityColumnKeys, tableActions } from '../../constants/constants';
 import { mockCities } from '../../constants/mocks';
@@ -9,8 +9,11 @@ import { getCityColumns } from '../../utils/getCityColumns';
 import styles from './CitiesContent.module.scss';
 
 import type { ICity } from '../../types/mockTypes';
+import type { OnTableChange, SortsType } from '@shared';
 
 export const CitiesContent = () => {
+  const format = useNumberFormat();
+
   const allColumnKeys = useMemo(
     () => cityColumnKeys.map(({ value }) => value as keyof ICity),
     [],
@@ -26,9 +29,10 @@ export const CitiesContent = () => {
         sorts: sortedInfo,
         visibleColumns,
         actions: tableActions,
+        format,
         onAction: () => {},
       }),
-    [sortedInfo, visibleColumns],
+    [format, sortedInfo, visibleColumns],
   );
 
   const handleVisibleChange = (value: (keyof ICity)[]) => {
