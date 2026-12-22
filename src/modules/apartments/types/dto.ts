@@ -1,6 +1,6 @@
-export type ApartmentStatus = 'booked' | 'free';
+import type { ApartmentStatus } from './types';
 
-export interface IApartment {
+export interface IApartmentDto {
   address: string;
   city: string;
   id: number;
@@ -9,9 +9,9 @@ export interface IApartment {
   status: ApartmentStatus;
 }
 
-export interface IApartmentsStatistics {
-  annualRevenue: number;
-  bookedApartments: number;
-  totalApartments: number;
-  yearlyBookings: number;
+export interface IApartmentsStatisticsDto {
+  annual_revenue: number;
+  booked_apartments: number;
+  total_apartments: number;
+  yearly_bookings: number;
 }

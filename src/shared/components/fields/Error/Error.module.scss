@@ -1,0 +1,10 @@
+.error {
+  position: absolute;
+  left: var(--space-xxs);
+  bottom: 0;
+
+  color: var(--color-error-text);
+  font-size: var(--text-sm);
+
+  transform: translateY(100%);
+}

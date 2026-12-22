@@ -2,6 +2,15 @@ import { EyeIcon, PenLineIcon, PlusIcon, TrashIcon } from '@shared';
 
 import type { ItemType } from '@common/types';
 
+export const APARTMENT_ACTIONS = [
+  'info',
+  'create',
+  'edit',
+  'duplicate',
+  'archive',
+  'delete',
+] as const;
+
 export const columnKeys = [
   { id: 1, value: 'city', label: 'Город' },
   { id: 2, value: 'address', label: 'Адрес' },
@@ -17,7 +26,7 @@ export const tableActions: ItemType[] = [
     icon: <EyeIcon />,
   },
   {
-    key: 'add',
+    key: 'create',
     label: 'Добавить',
     icon: <PlusIcon />,
   },
@@ -25,6 +34,17 @@ export const tableActions: ItemType[] = [
     key: 'edit',
     label: 'Изменить',
     icon: <PenLineIcon />,
+  },
+  {
+    key: 'duplicate',
+    label: 'Дублировать',
+    icon: <PenLineIcon />,
+  },
+  {
+    key: 'archive',
+    label: 'Архивировать',
+    icon: <TrashIcon />,
+    danger: true,
   },
   {
     key: 'delete',

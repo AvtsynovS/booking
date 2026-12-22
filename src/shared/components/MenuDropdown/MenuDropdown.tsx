@@ -1,4 +1,4 @@
-import { Dropdown } from '@common/ui-kit';
+import { Button, Dropdown } from '@common/ui-kit';
 
 import { MenuIcon } from '../../assets';
 
@@ -10,7 +10,7 @@ export const MenuDropdown = ({
 }: DropdownProps) => {
   return (
     <Dropdown {...props} trigger={trigger}>
-      <MenuIcon />
+      <Button type="text" icon={<MenuIcon />} />
     </Dropdown>
   );
 };

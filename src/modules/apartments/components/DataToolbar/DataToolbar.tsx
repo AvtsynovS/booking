@@ -5,7 +5,7 @@ import { Container, Filter, Search, useDebounceFn } from '@shared';
 
 import { CITIES, mockApartments } from '../../constants/mocks';
 
-import type { IApartment } from '../../types/dto';
+import type { IApartment } from '../../types';
 
 export const DataToolbar = () => {
   const [apartments, setApartments] = useState<IApartment[]>(mockApartments);

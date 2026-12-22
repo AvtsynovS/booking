@@ -6,8 +6,13 @@ import {
 } from '@shared';
 
 import { getApartmentStatus } from './getApartmentStatus';
+import { isActionType } from './guards';
 
-import type { ApartmentStatus, IApartment } from '../types/dto';
+import type {
+  ApartmentActionType,
+  ApartmentStatus,
+  IApartment,
+} from '../types';
 import type { ItemType, MenuInfo, TableColumnsType } from '@common/types';
 
 const { Link } = Typography;
@@ -17,7 +22,7 @@ type ColumnProps<T extends object> = {
   visibleColumns: (keyof T)[];
   sorts?: SortsType<T>;
   format: (value: number, config?: NumberFormatConfigType) => string;
-  onAction: (key: string, id: number) => void;
+  onActions: (action: ApartmentActionType) => void;
 };
 
 export const getApartmentColumns = ({
@@ -25,7 +30,7 @@ export const getApartmentColumns = ({
   visibleColumns,
   sorts,
   format,
-  onAction,
+  onActions,
 }: ColumnProps<IApartment>): TableColumnsType<IApartment> => {
   const sort = Array.isArray(sorts) ? sorts[0] : sorts;
 
@@ -44,6 +49,7 @@ export const getApartmentColumns = ({
       key: 'address',
       title: 'Адрес',
       dataIndex: 'address',
+      minWidth: 300,
       render: (text: string) => <Link>{text}</Link>,
       sorter: (a, b) => a.address.localeCompare(b.address),
       sortOrder: sort?.columnKey === 'address' ? sort.order : null,
@@ -86,11 +92,15 @@ export const getApartmentColumns = ({
       align: 'center',
       fixed: 'end',
       width: 100,
-      render: (_, { id }) => (
+      render: (_, { id, address }) => (
         <MenuDropdown
           menu={{
             items: actions,
-            onClick: ({ key }: MenuInfo) => onAction(key, id),
+            onClick: ({ key }: MenuInfo) => {
+              if (isActionType(key)) {
+                onActions({ id, name: address, type: key });
+              }
+            },
           }}
         />
       ),

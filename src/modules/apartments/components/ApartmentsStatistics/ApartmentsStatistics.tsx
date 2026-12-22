@@ -6,7 +6,7 @@ import { Container, useNumberFormat } from '@shared';
 import { apartmentMockStats } from '../../constants/mocks';
 import { StatisticCard } from '../StatisticCard/StatisticCard';
 
-import type { IApartmentsStatistics } from '../../types/dto';
+import type { IApartmentsStatistics } from '../../types';
 import type { NumberFormatConfigType } from '@shared';
 
 interface StatCardConfig {
