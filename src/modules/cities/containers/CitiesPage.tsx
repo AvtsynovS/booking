@@ -1,5 +1,5 @@
-import { Flex } from '@common/ui-kit';
-import { PageHeader, spaces } from '@shared';
+import { Button, Flex } from '@common/ui-kit';
+import { PageHeader, PlusIcon, spaces } from '@shared';
 
 import { CitiesContent } from '../components/CitiesContent/CitiesContent';
 import { DataToolbar } from '../components/DataToolbar/DataToolbar';
@@ -10,8 +10,11 @@ export const CitiesPage = () => {
       <PageHeader
         title="Города"
         description="Статистика по городам"
-        icon={undefined}
-        label="Добавить город"
+        actions={
+          <Button type="primary" icon={<PlusIcon />}>
+            Добавить город
+          </Button>
+        }
       />
       <DataToolbar />
       <CitiesContent />

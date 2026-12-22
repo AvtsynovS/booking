@@ -1,5 +1,8 @@
-import type { IApartmentsStatistics } from '../types/dto';
-import type { IApartment } from '../types/dto';
+import type {
+  ApartmentStatus,
+  IApartment,
+  IApartmentsStatistics,
+} from '../types';
 
 export const apartmentMockStats: IApartmentsStatistics = {
   annualRevenue: 754000,
@@ -7,6 +10,8 @@ export const apartmentMockStats: IApartmentsStatistics = {
   totalApartments: 126,
   yearlyBookings: 221,
 };
+
+export const STATUS: ApartmentStatus[] = ['free', 'booked', 'archive'];
 
 export const CITIES = [
   {
@@ -28,7 +33,7 @@ export const CITIES = [
 
 export const mockApartments: IApartment[] = [
   {
-    id: 1,
+    id: '1',
     city: 'Москва',
     address: 'ул. Пятницкая, 12, кв. 24',
     rooms: 2,
@@ -36,7 +41,7 @@ export const mockApartments: IApartment[] = [
     status: 'booked',
   },
   {
-    id: 2,
+    id: '2',
     city: 'Москва',
     address: 'Красная Площадь, 1',
     rooms: 1,
@@ -44,7 +49,7 @@ export const mockApartments: IApartment[] = [
     status: 'free',
   },
   {
-    id: 3,
+    id: '3',
     city: 'Москва',
     address: 'ул. Северная, 56/2, кв. 213',
     rooms: 1,
@@ -52,7 +57,7 @@ export const mockApartments: IApartment[] = [
     status: 'booked',
   },
   {
-    id: 4,
+    id: '4',
     city: 'Воронеж',
     address: 'ул. 45 Стрелковой Дивизии, 40, кв. 41',
     rooms: 1,
@@ -60,7 +65,7 @@ export const mockApartments: IApartment[] = [
     status: 'free',
   },
   {
-    id: 5,
+    id: '5',
     city: 'Воронеж',
     address: 'ул. Кремлевская, 4, кв. 112',
     rooms: 3,
@@ -68,7 +73,7 @@ export const mockApartments: IApartment[] = [
     status: 'free',
   },
   {
-    id: 6,
+    id: '6',
     city: 'Воронеж',
     address: 'ул. Урицкого, 19, кв. 127',
     rooms: 2,
@@ -76,7 +81,7 @@ export const mockApartments: IApartment[] = [
     status: 'free',
   },
   {
-    id: 7,
+    id: '7',
     city: 'Санкт-Петербург',
     address: 'ул. Рыбачья, 191, кв. 124',
     rooms: 1,
@@ -84,7 +89,7 @@ export const mockApartments: IApartment[] = [
     status: 'booked',
   },
   {
-    id: 8,
+    id: '8',
     city: 'Санкт-Петербург',
     address: 'ул. Газовая, 281, кв. 15',
     rooms: 2,
@@ -92,7 +97,7 @@ export const mockApartments: IApartment[] = [
     status: 'free',
   },
   {
-    id: 9,
+    id: '9',
     city: 'Воронеж',
     address: 'ул. Васильковая, 12, кв. 204',
     rooms: 1,
@@ -100,7 +105,7 @@ export const mockApartments: IApartment[] = [
     status: 'booked',
   },
   {
-    id: 10,
+    id: '10',
     city: 'Санкт-Петербург',
     address: 'ул. Рыбачья, 191, кв. 124',
     rooms: 1,
@@ -108,15 +113,15 @@ export const mockApartments: IApartment[] = [
     status: 'free',
   },
   {
-    id: 11,
+    id: '11',
     city: 'Москва',
     address: 'ул. Павловская, 21, кв. 129',
     rooms: 3,
     price: 7200,
-    status: 'booked',
+    status: 'archive',
   },
   {
-    id: 12,
+    id: '12',
     city: 'Воронеж',
     address: 'пл. Ленина, 1, кв. 1',
     rooms: 2,

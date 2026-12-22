@@ -1,3 +1,4 @@
+import { ReactComponent as ArchiveIcon } from './archive.svg?react';
 import { ReactComponent as BuildingsIcon } from './building-complex.svg?react';
 import { ReactComponent as CalendarCheckIcon } from './calendar-check.svg?react';
 import { ReactComponent as CheckReadIcon } from './check-read.svg?react';
@@ -14,6 +15,7 @@ import { ReactComponent as SettingsIcon } from './settings.svg?react';
 import { ReactComponent as TrashIcon } from './trash.svg?react';
 
 export {
+  ArchiveIcon,
   BuildingsIcon,
   CalendarCheckIcon,
   CheckReadIcon,

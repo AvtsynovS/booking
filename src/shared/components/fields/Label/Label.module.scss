@@ -1,0 +1,15 @@
+.label {
+  display: block;
+  padding-left: var(--space-xxs);
+  font-weight: 500;
+  line-height: var(--line-height-snug);
+}
+
+.required {
+  &::after {
+    content: '*';
+    color: var(--color-error-text);
+    margin-left: var(--space-xxxs);
+    vertical-align: text-bottom;
+  }
+}

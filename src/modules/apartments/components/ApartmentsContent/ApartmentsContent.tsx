@@ -8,10 +8,15 @@ import { mockApartments } from '../../constants/mocks';
 import { getApartmentColumns } from '../../utils/getApartmentColumns';
 import styles from './ApartmentsContent.module.scss';
 
-import type { IApartment } from '../../types/dto';
+import type { IApartment } from '../../types';
+import type { ApartmentActionType } from '../../types';
 import type { OnTableChange, SortsType } from '@shared';
 
-export const ApartmentsContent = () => {
+type ApartmentsContentProps = {
+  onActions: (action: ApartmentActionType) => void;
+};
+
+export const ApartmentsContent = ({ onActions }: ApartmentsContentProps) => {
   const format = useNumberFormat();
 
   const allColumnKeys = useMemo(
@@ -30,9 +35,9 @@ export const ApartmentsContent = () => {
         visibleColumns,
         actions: tableActions,
         format,
-        onAction: () => {},
+        onActions,
       }),
-    [format, sortedInfo, visibleColumns],
+    [format, onActions, sortedInfo, visibleColumns],
   );
 
   const handleVisibleChange = (value: (keyof IApartment)[]) => {
